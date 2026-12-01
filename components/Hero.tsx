@@ -12,6 +12,7 @@ import PhysiotherapyStudents2 from "../public/collegestuds.jpg";
 const APPLY_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSeNZi8r2gbHvLu9wPG5GALbA4HN3PeTT5cK1WyEh1pHMDBeFw/viewform";
 const INAUGURATION = "/documents/BPTINDUCTION.pdf";
+
 const heroImages = [
   { src: collegeImage, alt: "P K Das College of Physiotherapy campus" },
   { src: collegeImage1, alt: "P K Das College campus" },
