@@ -11,7 +11,7 @@ import PhysiotherapyStudents2 from "../public/collegestuds.jpg";
 
 const APPLY_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSeNZi8r2gbHvLu9wPG5GALbA4HN3PeTT5cK1WyEh1pHMDBeFw/viewform";
-
+const INAUGURATION = "/documents/BPTINDUCTION.pdf";
 const heroImages = [
   { src: collegeImage, alt: "P K Das College of Physiotherapy campus" },
   { src: collegeImage1, alt: "P K Das College campus" },
@@ -36,9 +36,8 @@ export default function Hero() {
         {heroImages.map((image, index) => (
           <div
             key={index}
-            className={`absolute inset-0 transition-opacity duration-[1200ms] ease-in-out ${
-              currentImage === index ? "opacity-100" : "opacity-0"
-            }`}
+            className={`absolute inset-0 transition-opacity duration-[1200ms] ease-in-out ${currentImage === index ? "opacity-100" : "opacity-0"
+              }`}
           >
             <Image
               src={image.src}
@@ -86,14 +85,14 @@ export default function Hero() {
 
           {/* Buttons */}
           <div className="mt-9 flex flex-wrap items-center gap-4">
-          <a
-            href={APPLY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bg-[#43ab5e] hover:bg-[#389450] text-white transition-all duration-300 rounded-full px-8 py-3.5 font-bold text-[15px] shadow-[0_14px_30px_-10px_rgba(67,171,94,0.65)] hover:-translate-y-0.5 hover:shadow-[0_18px_35px_-10px_rgba(67,171,94,0.75)]"
-          >
-            Apply Now
-          </a>
+            <a
+              href={APPLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#43ab5e] hover:bg-[#389450] text-white transition-all duration-300 rounded-full px-8 py-3.5 font-bold text-[15px] shadow-[0_14px_30px_-10px_rgba(67,171,94,0.65)] hover:-translate-y-0.5 hover:shadow-[0_18px_35px_-10px_rgba(67,171,94,0.75)]"
+            >
+              Apply Now
+            </a>
             <a
               href={APPLY_URL}
               target="_blank"
@@ -102,6 +101,15 @@ export default function Hero() {
             >
               Enquire Now
             </a>
+            <a
+              href={INAUGURATION}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-white/70 bg-white/5 backdrop-blur-sm text-white hover:bg-white hover:text-primary transition rounded-full px-8 py-3.5 font-bold text-[15px]"
+            >
+              Inauguration
+            </a>
+
           </div>
 
           {/* Trust badges */}
@@ -124,11 +132,10 @@ export default function Hero() {
             type="button"
             aria-label={`Show hero image ${index + 1}`}
             onClick={() => setCurrentImage(index)}
-            className={`h-1.5 rounded-full transition-all duration-500 ${
-              currentImage === index
-                ? "w-8 bg-secondary"
-                : "w-1.5 bg-white/60 hover:bg-white/90"
-            }`}
+            className={`h-1.5 rounded-full transition-all duration-500 ${currentImage === index
+              ? "w-8 bg-secondary"
+              : "w-1.5 bg-white/60 hover:bg-white/90"
+              }`}
           />
         ))}
       </div>
